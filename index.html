@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home AI - Energy Saver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏠 Smart Home AI</h1>
+    <p>Intelligent Home Energy Management System</p>
+    <span class="tag">ENERGY SAVER PROTOTYPE</span>
+</header>
+
+<main>
+
+    <section class="welcome">
+        <h2>Welcome Home!</h2>
+        <p>Monitor devices and discover ways to save electricity.</p>
+    </section>
+
+    <h2>💡 Main Device Controls</h2>
+
+    <section class="devices">
+        <div class="device-card">
+            <h3>💡 Smart Light</h3>
+            <p id="lightStatus">OFF</p>
+            <button onclick="toggleLight()">Turn ON / OFF</button>
+        </div>
+
+        <div class="device-card">
+            <h3>🌀 Smart Fan</h3>
+            <p id="fanStatus">OFF</p>
+            <button onclick="toggleFan()">Turn ON / OFF</button>
+        </div>
+
+        <div class="device-card">
+            <h3>❄️ Air Conditioner</h3>
+            <p id="acStatus">OFF</p>
+            <button onclick="toggleAC()">Turn ON / OFF</button>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>🌡️ Temperature Control</h2>
+        <h3 id="temperature">24°C</h3>
+        <button onclick="changeTemp(-1)">−</button>
+        <button onclick="changeTemp(1)">+</button>
+    </section>
+
+    <section class="clock-box">
+        <h2>🕒 Live Clock</h2>
+        <h1 id="clock">00:00:00</h1>
+        <p id="date">Loading date...</p>
+    </section>
+
+    <h2>🏠 Room-wise Control</h2>
+
+    <section class="rooms">
+        <div class="room-card">
+            <h3>🛏️ Bedroom</h3>
+            <p>Status: <span id="bedroomStatus">OFF</span></p>
+            <button onclick="controlRoom('bedroom', true)">Light ON</button>
+            <button onclick="controlRoom('bedroom', false)">Light OFF</button>
+        </div>
+
+        <div class="room-card">
+            <h3>🛋️ Living Room</h3>
+            <p>Status: <span id="livingroomStatus">OFF</span></p>
+            <button onclick="controlRoom('livingroom', true)">Light ON</button>
+            <button onclick="controlRoom('livingroom', false)">Light OFF</button>
+        </div>
+
+        <div class="room-card">
+            <h3>🍳 Kitchen</h3>
+            <p>Status: <span id="kitchenStatus">OFF</span></p>
+            <button onclick="controlRoom('kitchen', true)">Light ON</button>
+            <button onclick="controlRoom('kitchen', false)">Light OFF</button>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>⚡ Energy Monitoring</h2>
+        <h1 id="totalPower">0 W</h1>
+        <p>Current simulated power usage</p>
+
+        <div class="stats">
+            <div>
+                <h3 id="dailyEnergy">0.00 kWh</h3>
+                <p>Estimated 8-hour energy</p>
+            </div>
+
+            <div>
+                <h3 id="savingScore">100%</h3>
+                <p>Energy-saving score</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="chart-section">
+        <h2>📊 Room Energy Comparison</h2>
+
+        <div class="chart-row">
+            <span>Bedroom</span>
+            <div class="bar"><div id="bedroomBar" class="fill"></div></div>
+            <span id="bedroomChartValue">0 W</span>
+        </div>
+
+        <div class="chart-row">
+            <span>Living</span>
+            <div class="bar"><div id="livingroomBar" class="fill"></div></div>
+            <span id="livingroomChartValue">0 W</span>
+        </div>
+
+        <div class="chart-row">
+            <span>Kitchen</span>
+            <div class="bar"><div id="kitchenBar" class="fill"></div></div>
+            <span id="kitchenChartValue">0 W</span>
+        </div>
+    </section>
+
+    <section class="ai-section">
+        <h2>🧠 Intelligent Energy Assistant</h2>
+        <p>Get suggestions based on simulated power usage.</p>
+
+        <button onclick="analyzeEnergy()">Analyse My Energy</button>
+
+        <div class="analysis-result">
+            <h3 id="analysisStatus">Waiting for analysis...</h3>
+            <p id="recommendations">Your suggestions will appear here.</p>
+        </div>
+    </section>
+
+    <section class="auto-section">
+        <h2>🤖 Automatic Energy Monitoring</h2>
+        <p id="autoStatus">Auto Mode: OFF</p>
+
+        <button id="autoButton" onclick="toggleAutoMode()">
+            Enable Auto Mode
+        </button>
+
+        <div id="autoResult">
+            Automatic monitoring is currently disabled.
+        </div>
+    </section>
+
+    <section class="report-section">
+        <h2>📄 Smart Energy Saving Report</h2>
+
+        <button onclick="generateReport()">Generate Report</button>
+
+        <div class="report-result">
+            <p id="reportPower">Current Power: 0 W</p>
+            <p id="reportEnergy">Estimated Consumption: 0 kWh</p>
+            <p id="reportCost">Estimated Electricity Cost: ₹0</p>
+            <p id="reportSaving">Potential Saving: ₹0</p>
+            <p id="reportMessage">Your report will appear here.</p>
+        </div>
+    </section>
+
+    <section class="notification-section">
+        <h2>🔔 Notifications</h2>
+        <p id="notification">Welcome! Smart Home AI is ready.</p>
+    </section>
+
+</main>
+
+<footer>
+    Smart Home AI | Intelligent Energy Saver | Hackathon Project
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
