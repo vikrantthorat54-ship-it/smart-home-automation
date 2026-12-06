@@ -1,0 +1,193 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: white;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: #17243a;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 12px;
+    border: 1px solid #00e5ff;
+    border-radius: 20px;
+    color: #00e5ff;
+    font-size: 12px;
+}
+
+h2 {
+    margin: 20px 0;
+}
+
+.welcome,
+.panel,
+.clock-box,
+.chart-section,
+.ai-section,
+.auto-section,
+.report-section,
+.notification-section {
+    background: #17243a;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    border: 1px solid #263c5b;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+
+.devices,
+.rooms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.device-card,
+.room-card {
+    flex: 1;
+    min-width: 220px;
+    background: #17243a;
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid #263c5b;
+}
+
+.device-card p,
+.room-card p {
+    margin: 12px 0;
+}
+
+button {
+    background: #00bcd4;
+    color: #07111f;
+    border: none;
+    padding: 12px 18px;
+    margin: 8px 3px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00e5ff;
+    transform: scale(1.03);
+}
+
+.clock-box {
+    text-align: center;
+}
+
+.clock-box h1 {
+    color: #00e5ff;
+    font-size: 35px;
+    margin: 15px;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.stats > div {
+    flex: 1;
+    min-width: 150px;
+    background: #263c5b;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: 90px 1fr 50px;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.bar {
+    background: #263c5b;
+    height: 18px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    width: 0%;
+    background: #00e5ff;
+    border-radius: 20px;
+    transition: width 0.5s;
+}
+
+.analysis-result,
+.report-result,
+#autoResult {
+    background: #263c5b;
+    padding: 20px;
+    margin-top: 18px;
+    border-radius: 10px;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+#analysisStatus,
+#autoStatus {
+    color: #00e5ff;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+#recommendations {
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+#notification {
+    background: #263c5b;
+    color: #00e5ff;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 25px;
+    color: #aab8cc;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .device-card,
+    .room-card {
+        width: 100%;
+    }
+}
